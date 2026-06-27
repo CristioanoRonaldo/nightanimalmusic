@@ -1,0 +1,9 @@
+{
+  "name": "night-animal-music",
+  "version": "1.0.0",
+  "description": "Night Animal Music — Guitar, Vocals & Piano coaching website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
